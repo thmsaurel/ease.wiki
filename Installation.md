@@ -1,5 +1,3 @@
-# Installation
-
 EASE is a python tool to launch exploit. It works with Python2.
 
 ## Dependencies
