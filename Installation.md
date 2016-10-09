@@ -51,7 +51,3 @@ git clone https://github.com/thmsaurel/ease
 ```
 
 Now, you can use it !
-
-## Links
-- [Usage]() (soon)
-- [Developers]() (soon)
